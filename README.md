@@ -18,11 +18,24 @@
    </sub>
 </div>
 
+## 弃用通知 <sub>Deprecation Notice</sub>
+
+⚠ **当前分支已弃用！**  
+⚠ **Current branch is deprecated!**
+
+由于项目规划原因，现已弃用此分支。后续计划将项目更名为 UniLoom，以反映其对大多数 Unity 游戏资产的支持，而不仅限于《明日方舟》游戏。请访问最新仓库以了解最新信息。  
+Due to project planning reasons, this branch has been deprecated. We will rename the project to UniLoom to reflect its support for most Unity game assets and not only for Arknights. Please visit the latest repository for the latest information.
+
+弃用日期：2026年12月  
+Deprecation date: December 2026
+
+---
+
 ## 介绍 <sub>Intro</sub>
 
-**正在开发中（This Project is Now Working in Progress...）**
-
 **ArkStudio** 是为游戏《明日方舟》开发的，能够一体化管理游戏资源的非官方项目。
+
+当前分支功能尚不完整，暂不提供详细使用教程。
 
 ### 背景
 
