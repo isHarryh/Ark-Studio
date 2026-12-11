@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "uniloom-server"
+version = "1.0.0"
+description = "Thin FastAPI REST and SSE protocol adapter for UniLoom"
+requires-python = ">=3.12,<4"
+dependencies = [
+    "fastapi>=0.165,<0.166",
+    "loguru>=0.8,<0.9",
+    "pydantic>=2.14,<2.15",
+    "uniloom-core", # peer
+    "uvicorn[standard]>=0.56,<0.57",
+]
+
+[project.scripts]
+uniloom-server = "uniloom_server.app:run"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/uniloom_server"]

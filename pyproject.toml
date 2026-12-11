@@ -1,0 +1,47 @@
+[project]
+name = "uniloom-workspace"
+version = "1.0.0"
+description = "UniLoom monorepo workspace root"
+requires-python = ">=3.12,<4"
+dependencies = [
+    "uniloom-core",
+    "uniloom-server",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29,<0.30",
+    "pyright>=1,<2",
+    "pytest>=9,<10",
+    "pytest-asyncio>=1,<2",
+    "ruff>=0.17,<0.18",
+]
+
+[tool.uv.workspace]
+members = [
+    "packages/core",
+    "packages/server",
+]
+
+[tool.uv.sources]
+uniloom-core = { workspace = true }
+uniloom-server = { workspace = true }
+
+[tool.ruff]
+target-version = "py312"
+line-length = 120
+src = ["packages"]
+
+[tool.ruff.lint]
+select = ["ASYNC", "B", "E", "F", "I", "PT", "RUF", "SIM", "UP"]
+
+[tool.pyright]
+pythonVersion = "3.12"
+typeCheckingMode = "standard"
+include = ["packages"]
+
+[tool.pytest]
+strict = true
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["packages/*/tests"]

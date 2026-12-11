@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "uniloom-core"
+version = "1.0.0"
+description = "Headless core engine, data models, storage, and services for UniLoom"
+requires-python = ">=3.12,<4"
+dependencies = [
+    "aiosqlite>=0.22,<0.23",
+    "loguru>=0.8,<0.9",
+    "pydantic>=2.14,<2.15",
+    "tomli-w>=1,<2",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/uniloom_core"]
