@@ -43,7 +43,7 @@ UniLoom 本体仅提供通用资产解析之基础设施，不包含任何受版
 
 ## 使用方法 <sub>Usage</sub>
 
-本项目后端基于 Python 3.12+ 与 FastAPI 构建，采用 [uv Workspace]() 管理多包依赖。
+本项目后端基于 Python 3.12+ 与 [FastAPI](https://fastapi.tiangolo.com/) 构建，采用 [uv](https://docs.astral.sh/uv/#installation) Workspace 管理多包依赖。
 
 当前仓库处于早期开发阶段，暂未提供图形界面。开发者可通过以下命令初始化环境并启动本地接口服务：
 
