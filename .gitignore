@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Generated files
+build/
+dist/
+
+# Local data
+.uniloom/
+*.db
+*.db-*
+*.sqlite*
+
+# Node.js
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
